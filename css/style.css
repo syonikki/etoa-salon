@@ -1,0 +1,82 @@
+/* =========================
+   Base
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family:
+        "Yu Gothic",
+        "Hiragino Sans",
+        sans-serif;
+
+    color: #444;
+
+    background: #faf8f5;
+
+    line-height: 1.8;
+
+}
+.hero{
+
+    text-align:center;
+
+    padding:120px 20px;
+
+}
+.hero h1{
+
+    font-size:64px;
+
+    font-weight:300;
+
+    letter-spacing:12px;
+
+    margin-bottom:20px;
+
+}
+.hero p{
+
+    font-size:18px;
+
+    color:#777;
+
+    letter-spacing:2px;
+
+    margin-bottom:40px;
+
+}
+.hero a{
+
+    display:inline-block;
+
+    padding:16px 42px;
+
+    background:#C8B7A6;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:999px;
+
+    transition:.3s;
+
+}
+.hero {
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+}
+.hero a:hover{
+
+    opacity:0.85;
+
+}
